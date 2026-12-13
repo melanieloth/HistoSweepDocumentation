@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf9fc">
+  <title>Input Modes &amp; Parameters · HistoSweep documentation</title>
+  <link rel="icon" href="assets/histosweep-mark.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/search-index.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#doc-body">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <button class="menu-toggle js-only" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <a class="wordmark" href="index.html"><img src="assets/histosweep-mark.png" alt="" width="48" height="37"><span>HistoSweep</span></a>
+      <span class="header-type">Documentation</span>
+      <div class="header-actions">
+        <button class="search-open js-only" aria-label="Search documentation" type="button" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.6" cy="10.6" r="6.8"/><path d="m16 16 5 5"/></svg><span>Search docs</span><kbd>/</kbd></button>
+        <a class="repo-link" aria-label="HistoSweep on GitHub" href="https://github.com/amesch441-o1/HistoSweep"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="5" r="2.1"/><circle cx="7" cy="19" r="2.1"/><circle cx="17" cy="7" r="2.1"/><path d="M7 8v9m0-3c7 0 10-1 10-5"/></svg><span>GitHub</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" id="site-nav">
+      <nav aria-label="Documentation">
+        <p class="nav-group">Getting started</p>
+        <a data-doc="index" href="index.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7M5 9v11h14V9M10 20v-6h4v6"/></svg><span>Overview</span></a>
+        <a data-doc="installation" href="installation.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m6.5 9 3 3-3 3M12.5 15h4"/></svg><span>Installation</span></a>
+        <a data-doc="inputs" href="inputs.html" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M4 9h16M4 14h8"/></svg><span>Input Modes &amp; Parameters</span></a>
+        <p class="nav-group">Tutorials</p>
+        <a data-doc="option1-notebook" href="option1-notebook.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5c3-1.5 6-1.5 9 .5 3-2 6-2 9-.5v13c-3-1.4-6-1.4-9 .5-3-1.9-6-1.9-9-.5z"/><path d="M12 6v13"/></svg><span>Interactive Notebook</span></a>
+        <a data-doc="option2-command-line" href="option2-command-line.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5c3-1.5 6-1.5 9 .5 3-2 6-2 9-.5v13c-3-1.4-6-1.4-9 .5-3-1.9-6-1.9-9-.5z"/><path d="M12 6v13"/></svg><span>Command Line Script</span></a>
+        <a data-doc="option3-batch-job" href="option3-batch-job.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5c3-1.5 6-1.5 9 .5 3-2 6-2 9-.5v13c-3-1.4-6-1.4-9 .5-3-1.9-6-1.9-9-.5z"/><path d="M12 6v13"/></svg><span>Batch Job Submission</span></a>
+        <p class="nav-group">Reference</p>
+        <a data-doc="reference" href="reference.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h5m4 0h7M4 12h9m4 0h3M4 18h2m4 0h10"/><circle cx="11" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg><span>Pipeline reference</span></a>
+        <p class="nav-group resources">Project resources</p>
+        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12889531/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h12v17H7a2.5 2.5 0 0 1 0-5h12M4.5 17.5v-12A2.5 2.5 0 0 1 7 3z"/><path d="M8 7h7m-7 3h5"/></svg><span>Methods paper</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m0-6-9 9m-1-8H5v15h14v-6"/></svg></a>
+        <a href="https://zenodo.org/records/18165537"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="4" rx="1"/><path d="M5 7v13h14V7M10 11h4"/></svg><span>Study data</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m0-6-9 9m-1-8H5v15h14v-6"/></svg></a>
+      </nav>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><a href="#input-modes">Input Modes</a><a href="#preparing-your-image-files">Preparing Your Image Files</a><a href="#user-defined-input-parameters">User-Defined Input Parameters</a><a href="#next-steps">Next Steps</a></nav>
+      <div class="revision"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="5" r="2.1"/><circle cx="7" cy="19" r="2.1"/><circle cx="17" cy="7" r="2.1"/><path d="M7 8v9m0-3c7 0 10-1 10-5"/></svg><span>Source revision <a href="https://github.com/amesch441-o1/HistoSweep/tree/907e70021754295716bbc2671b37a17309f78e97">907e700</a></span></div>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><a href="index.html">Docs</a><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg><span>Input Modes &amp; Parameters</span></div>
+      <article id="doc-body" tabindex="-1"><h1 id="input-modes-parameters">Input Modes &amp; Parameters</h1>
+<p>Before running HistoSweep in any mode, configure your input folder and
+parameters as described below. These settings apply to the interactive Jupyter Notebook,
+Python command line scripts, and batch job submission.</p>
+<hr />
+<h2 id="input-modes">Input Modes</h2>
+<p>HistoSweep supports two input modes depending on how many images you
+want to process.</p>
+<h3 id="single-image-mode">🔹 Single-Image Mode</h3>
+<p>Place your image in a folder under <code>HE/</code> and name it according to the
+processing stage you are starting from:</p>
+<table>
+<thead>
+<tr>
+<th>Processing Stage</th>
+<th>Filename</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Raw (unscaled)</td>
+<td><code>he-raw.*</code></td>
+</tr>
+<tr>
+<td>Scaled</td>
+<td><code>he-scaled.*</code></td>
+</tr>
+<tr>
+<td>Preprocessed</td>
+<td><code>he.*</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Example folder structure:</strong></p>
+<pre><code>HistoSweep/
+└── HE/
+└── my-sample/
+└── he-raw.jpg
+</code></pre>
+<h3 id="multi-image-mode">🔹 Multi-Image Mode</h3>
+<p>Place multiple H&amp;E images in a folder under <code>HE/</code>. The pipeline will:</p>
+<ul>
+<li>Automatically detect and process all files with compatible extensions</li>
+<li>Run each image independently</li>
+<li>Enable parallelization based on available nodes/cores</li>
+</ul>
+<blockquote>
+<p>💡 No specific filename formatting is required for multi-image mode.</p>
+</blockquote>
+<hr />
+<h2 id="preparing-your-image-files">Preparing Your Image Files</h2>
+<h3 id="single-image-mode_1">Single-Image Mode</h3>
+<p>Create a folder such as <code>HE/specimen_A/</code> and place a working copy of your
+RGB H&amp;E image inside it. Name the file according to the processing stage
+you are starting from:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Your Starting Image</th>
+<th style="text-align: left;">Example Filename</th>
+<th style="text-align: center;"><code>need_scaling_flag</code></th>
+<th style="text-align: center;"><code>need_preprocessing_flag</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Original scan</td>
+<td style="text-align: left;"><code>he-raw.tif</code></td>
+<td style="text-align: center;"><code>True</code></td>
+<td style="text-align: center;"><code>True</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">Already at target resolution</td>
+<td style="text-align: left;"><code>he-scaled.tif</code></td>
+<td style="text-align: center;"><code>False</code></td>
+<td style="text-align: center;"><code>True</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">Fully prepared</td>
+<td style="text-align: left;"><code>he.tif</code></td>
+<td style="text-align: center;"><code>False</code></td>
+<td style="text-align: center;"><code>False</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Supported file extensions:</strong>
+<code>.jpg</code>, <code>.png</code>, <code>.tif</code>, <code>.tiff</code>, <code>.ome.tif</code>, <code>.svs</code>, <code>.ndpi</code></p>
+<blockquote>
+<p>⚠️ For NDPI files, start with <code>he-raw.ndpi</code> and enable both preparation
+flags. Preserve the actual file extension when renaming a slide.</p>
+</blockquote>
+<h3 id="multi-image-mode_1">Multi-Image Mode</h3>
+<p>Place all images directly in one folder. Each slide can keep its original
+filename.</p>
+<blockquote>
+<p>⚠️ Use distinct filenames — <code>case01.tif</code> and <code>case01.jpg</code> will both
+write to <code>HistoSweep_Output_case01/</code> and may conflict.</p>
+<p>💡 File discovery scans the top level only and skips filenames beginning
+with <code>._</code>. Keep overview images and thumbnails in a separate folder.</p>
+</blockquote>
+<h2 id="user-defined-input-parameters">User-Defined Input Parameters</h2>
+<p>Set these parameters at the top of the notebook or script before running.</p>
+<h3 id="basic-setup-preprocessing-and-resolution">Basic Setup, Preprocessing, and Resolution</h3>
+<pre><code class="language-python"># Path prefix to your H&amp;E image folder (inside HistoSweep directory)
+HE_prefix = 'HE/demo/'
+
+# Output directory
+output_directory = &quot;HistoSweep_Output&quot;
+
+# Flags for preprocessing
+need_scaling_flag = False        # True if image resolution ≠ desired pixel_size (e.g. 0.5 µm)
+need_preprocessing_flag = False  # True if image dimensions are not divisible by patch_size
+
+# Image resolution parameters
+pixel_size_raw = 0.5             # Microns per pixel in original image (provided by scanner metadata)
+pixel_size = 0.5                 # Desired resolution (µm/pixel)
+patch_size = 16                  # Size of one square patch (16x16 pixels → ~8 µm if pixel_size = 0.5)
+</code></pre>
+<h3 id="additional-filtering-options">Additional Filtering Options</h3>
+<pre><code class="language-python"># Artifact removal
+density_thresh = 100             # Controls the amount of density filtering (e.g. artifact removal)
+
+# Background cleaning for debris
+clean_background_flag = True     # Set to False to retain all fibrous/adipose regions
+min_size = 10                    # Minimum object size (for debris removal)
+</code></pre>
+<h2 id="next-steps">Next Steps</h2>
+<p>Once your inputs are configured, choose how to run the pipeline:</p>
+<ul>
+<li><a href="option1-notebook.html">Option 1 — Interactive Jupyter Notebook</a></li>
+<li><a href="option2-command-line.html">Option 2 — Python Command Line Script</a></li>
+<li><a href="option3-batch-job.html">Option 3 — Batch Job Submission</a></li>
+</ul></article>
+      <nav class="page-turn" aria-label="Next page"><a href="option1-notebook.html">Next &middot; Interactive Notebook</a></nav>
+      <footer><span>HistoSweep documentation</span><a href="assets/HistoSweep-LICENSE.txt">Project license</a></footer>
+    </main>
+  </div>
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="dialog-head"><h2 id="search-title">Search documentation</h2><button type="button" class="close-search" aria-label="Close search"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <label class="search-field"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.6" cy="10.6" r="6.8"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="Search pages, parameters, or output files" aria-label="Search pages, parameters, or output files" autocomplete="off"></label>
+    <p class="search-count" aria-live="polite"></p><ul class="search-results"></ul>
+  </dialog>
+</body>
+</html>

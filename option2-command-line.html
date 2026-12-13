@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf9fc">
+  <title>Command Line Script · HistoSweep documentation</title>
+  <link rel="icon" href="assets/histosweep-mark.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/search-index.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#doc-body">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <button class="menu-toggle js-only" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <a class="wordmark" href="index.html"><img src="assets/histosweep-mark.png" alt="" width="48" height="37"><span>HistoSweep</span></a>
+      <span class="header-type">Documentation</span>
+      <div class="header-actions">
+        <button class="search-open js-only" aria-label="Search documentation" type="button" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.6" cy="10.6" r="6.8"/><path d="m16 16 5 5"/></svg><span>Search docs</span><kbd>/</kbd></button>
+        <a class="repo-link" aria-label="HistoSweep on GitHub" href="https://github.com/amesch441-o1/HistoSweep"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="5" r="2.1"/><circle cx="7" cy="19" r="2.1"/><circle cx="17" cy="7" r="2.1"/><path d="M7 8v9m0-3c7 0 10-1 10-5"/></svg><span>GitHub</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" id="site-nav">
+      <nav aria-label="Documentation">
+        <p class="nav-group">Getting started</p>
+        <a data-doc="index" href="index.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7M5 9v11h14V9M10 20v-6h4v6"/></svg><span>Overview</span></a>
+        <a data-doc="installation" href="installation.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m6.5 9 3 3-3 3M12.5 15h4"/></svg><span>Installation</span></a>
+        <a data-doc="inputs" href="inputs.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M4 9h16M4 14h8"/></svg><span>Input Modes &amp; Parameters</span></a>
+        <p class="nav-group">Tutorials</p>
+        <a data-doc="option1-notebook" href="option1-notebook.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5c3-1.5 6-1.5 9 .5 3-2 6-2 9-.5v13c-3-1.4-6-1.4-9 .5-3-1.9-6-1.9-9-.5z"/><path d="M12 6v13"/></svg><span>Interactive Notebook</span></a>
+        <a data-doc="option2-command-line" href="option2-command-line.html" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5c3-1.5 6-1.5 9 .5 3-2 6-2 9-.5v13c-3-1.4-6-1.4-9 .5-3-1.9-6-1.9-9-.5z"/><path d="M12 6v13"/></svg><span>Command Line Script</span></a>
+        <a data-doc="option3-batch-job" href="option3-batch-job.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5c3-1.5 6-1.5 9 .5 3-2 6-2 9-.5v13c-3-1.4-6-1.4-9 .5-3-1.9-6-1.9-9-.5z"/><path d="M12 6v13"/></svg><span>Batch Job Submission</span></a>
+        <p class="nav-group">Reference</p>
+        <a data-doc="reference" href="reference.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h5m4 0h7M4 12h9m4 0h3M4 18h2m4 0h10"/><circle cx="11" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg><span>Pipeline reference</span></a>
+        <p class="nav-group resources">Project resources</p>
+        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12889531/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h12v17H7a2.5 2.5 0 0 1 0-5h12M4.5 17.5v-12A2.5 2.5 0 0 1 7 3z"/><path d="M8 7h7m-7 3h5"/></svg><span>Methods paper</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m0-6-9 9m-1-8H5v15h14v-6"/></svg></a>
+        <a href="https://zenodo.org/records/18165537"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="4" rx="1"/><path d="M5 7v13h14V7M10 11h4"/></svg><span>Study data</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m0-6-9 9m-1-8H5v15h14v-6"/></svg></a>
+      </nav>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><a href="#overview">Overview</a><a href="#prerequisites">Prerequisites</a><a href="#which-script-should-i-use">Which Script Should I Use?</a><a href="#single-image-pipeline">Single Image Pipeline</a><a href="#-">---</a><a href="#multi-image-pipeline">Multi Image Pipeline</a><a href="#-_1">---</a><a href="#troubleshooting">Troubleshooting</a></nav>
+      <div class="revision"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="5" r="2.1"/><circle cx="7" cy="19" r="2.1"/><circle cx="17" cy="7" r="2.1"/><path d="M7 8v9m0-3c7 0 10-1 10-5"/></svg><span>Source revision <a href="https://github.com/amesch441-o1/HistoSweep/tree/907e70021754295716bbc2671b37a17309f78e97">907e700</a></span></div>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><a href="index.html">Docs</a><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg><span>Command Line Script</span></div>
+      <article id="doc-body" tabindex="-1"><h1 id="option-2-python-command-line-script">Option 2: Python Command Line Script</h1>
+<h2 id="overview">Overview</h2>
+<p>Run HistoSweep directly from the terminal using either the single-image
+or multi-image Python script. This option is ideal if you are comfortable
+with the command line, want more control over parameters than the batch
+job allows, or need to run the pipeline without JupyterLab installed.</p>
+<hr />
+<h2 id="prerequisites">Prerequisites</h2>
+<p>Complete the <a href="installation.html">Installation</a> guide before continuing.
+This covers cloning the repository, setting up the Conda environment,
+and verifying your setup with the module and image checks.</p>
+<p>Before running on your own images, configure your image folder and parameters as described
+in <a href="inputs.html">Input Modes &amp; Parameters</a>.</p>
+<hr />
+<h2 id="which-script-should-i-use">Which Script Should I Use?</h2>
+<table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Use When</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>run_HistoSweep_single.py</code></td>
+<td>You have <strong>one</strong> image to process</td>
+</tr>
+<tr>
+<td><code>run_HistoSweep_multi.py</code></td>
+<td>You have a <strong>folder of multiple</strong> images to process in parallel</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="single-image-pipeline">Single Image Pipeline</h2>
+<h3 id="method-a-edit-the-script-directly-recommended-for-first-time-users">Method A: Edit the Script Directly <em>(Recommended for First-Time Users)</em></h3>
+<p><strong>Step 1 — Activate the environment and move into the inner directory:</strong></p>
+<pre><code class="language-sh">conda activate histosweep
+cd HistoSweep
+</code></pre>
+<p><strong>Step 2 — Check Directory:</strong></p>
+<p>Ensure that you are in the <strong>inner <code>HistoSweep/</code> directory</strong>:</p>
+<p>Expected output:</p>
+<pre><code>/your/local/path/HistoSweep/HistoSweep
+</code></pre>
+<p><strong>Step 3 — Open <code>run_HistoSweep_single.py</code> in a text editor and update
+the USER CONFIGURATION section at the top of the file:</strong></p>
+<p>For the <strong>demo</strong>, the defaults are already configured:</p>
+<pre><code class="language-python">HE_prefix = 'HE/demo/'
+output_dir = 'HE/demo/HistoSweep_Output'
+</code></pre>
+<p>For <strong>your own images</strong>, replace with your paths:</p>
+<pre><code class="language-python">HE_prefix = 'path/to/your/image/folder/'
+output_dir = 'path/to/your/output/'
+</code></pre>
+<blockquote>
+<p>⚠️ Keep the trailing slash in <code>HE_prefix</code>. The single-image rescaler
+appends <code>he-raw</code> directly to that string.</p>
+</blockquote>
+<p><strong>Step 4 — Adjust parameters as needed:</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: center;">Default</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>pixel_size_raw</code></td>
+<td style="text-align: center;"><code>0.5</code></td>
+<td style="text-align: left;">Microns per pixel in your original image</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>pixel_size</code></td>
+<td style="text-align: center;"><code>0.5</code></td>
+<td style="text-align: left;">Target pixel size after rescaling</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>patch_size</code></td>
+<td style="text-align: center;"><code>16</code></td>
+<td style="text-align: left;">Size of each patch used in analysis</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>density_thresh</code></td>
+<td style="text-align: center;"><code>100</code></td>
+<td style="text-align: left;">Density threshold for filtering</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>min_size</code></td>
+<td style="text-align: center;"><code>10</code></td>
+<td style="text-align: left;">Minimum size to remove isolated debris</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>need_scaling_flag</code></td>
+<td style="text-align: center;"><code>True</code></td>
+<td style="text-align: left;">Set to <code>False</code> if no rescaling needed</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>need_preprocessing_flag</code></td>
+<td style="text-align: center;"><code>True</code></td>
+<td style="text-align: left;">Set to <code>False</code> to skip preprocessing</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>clean_background_flag</code></td>
+<td style="text-align: center;"><code>True</code></td>
+<td style="text-align: left;">Set to <code>False</code> to skip background cleaning</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Step 5 — Run the script:</strong></p>
+<pre><code class="language-sh">python run_HistoSweep_single.py
+</code></pre>
+<hr />
+<h3 id="method-b-pass-arguments-via-command-line">Method B: Pass Arguments via Command Line</h3>
+<p>Override any parameter directly from the terminal without editing the script:</p>
+<pre><code class="language-sh">python run_HistoSweep_single.py \
+    --HE_prefix 'path/to/your/image/' \
+    --output_dir 'path/to/your/output/' \
+    --pixel_size_raw 0.5 \
+    --pixel_size 0.5 \
+    --patch_size 16 \
+    --density_thresh 100 \
+    --min_size 10 \
+    --need_scaling_flag True \
+    --need_preprocessing_flag True \
+    --clean_background_flag True
+</code></pre>
+<blockquote>
+<p>💡 Any argument you do not pass will fall back to the default values
+set in the USER CONFIGURATION section of the script.</p>
+</blockquote>
+<hr />
+<h3 id="expected-output">Expected Output</h3>
+<p>When the script runs successfully you will see:</p>
+<pre><code>******* Starting HistoSweep single image pipeline... *******
+✅ HistoSweep processing complete.
+</code></pre>
+<p>Results will be saved to the folder specified in <code>output_dir</code>. To verify
+your results, check:</p>
+<ul>
+<li><code>mask-small.png</code> — patch grid overview</li>
+<li><code>mask.png</code> — full resolution tissue mask</li>
+<li><code>HistoSweep_parameters.txt</code> — record of all settings used</li>
+</ul>
+<blockquote>
+<p>💡 White marks retained tissue. Black marks excluded patches. Check the
+boundary of a tissue section, a nuclei-rich region, and any pale tissue
+you intend to analyze.</p>
+<p>💡 To inspect the effect of debris removal, rerun with
+<code>--clean_background_flag False</code> and a fresh output directory. A fresh
+directory also prevents a cached <code>he.*</code> or <code>he-scaled.*</code> from taking
+precedence over a new input.</p>
+</blockquote>
+<h2 id="-">---</h2>
+<h2 id="multi-image-pipeline">Multi Image Pipeline</h2>
+<p>Use this script to process an entire folder of images in parallel.</p>
+<blockquote>
+<p>⚠️ <strong>Important:</strong> All images in the folder must share the same
+acquisition resolution. Split cohorts with different input resolutions
+into separate folders and run them independently.</p>
+</blockquote>
+<h3 id="preparing-your-image-folder">Preparing Your Image Folder</h3>
+<p>Place all images directly in one folder. Each slide can keep its original
+filename.</p>
+<blockquote>
+<p>⚠️ Use distinct filenames — <code>case01.tif</code> and <code>case01.jpg</code> will both
+write to <code>HistoSweep_Output_case01/</code> and may conflict.</p>
+<p>💡 File discovery scans the top level only and skips filenames beginning
+with <code>._</code>. Keep overview images and thumbnails in a separate folder.</p>
+</blockquote>
+<hr />
+<h3 id="method-a-edit-the-script-directly-recommended-for-first-time-users_1">Method A: Edit the Script Directly <em>(Recommended for First-Time Users)</em></h3>
+<p><strong>Step 1 — Activate the environment and move into the inner directory:</strong></p>
+<pre><code class="language-sh">conda activate histosweep
+cd HistoSweep
+</code></pre>
+<p><strong>Step 2 — Check Directory:</strong></p>
+<p>Ensure that you are in the <strong>inner <code>HistoSweep/</code> directory</strong>:</p>
+<p>Expected output:</p>
+<pre><code>/your/local/path/HistoSweep/HistoSweep
+</code></pre>
+<p><strong>Step 3 — Open <code>run_HistoSweep_multi.py</code> in a text editor and update
+the USER CONFIGURATION section at the top of the file:</strong></p>
+<p>For the <strong>demo</strong>, the defaults are already configured:</p>
+<pre><code class="language-python">HE_prefix = 'HE/demo_multi/'
+output_dir = f&quot;{HE_prefix}/HistoSweep_Output&quot;
+</code></pre>
+<p>For <strong>your own images</strong>, replace with your paths:</p>
+<pre><code class="language-python">HE_prefix = 'path/to/your/image/folder/'
+output_dir = 'path/to/your/output/'
+</code></pre>
+<p><strong>Step 4 — Set the number of parallel workers:</strong></p>
+<pre><code class="language-python">num_workers = 4    # Increase for faster processing if your machine allows
+</code></pre>
+<blockquote>
+<p>💡 Choose a worker count that fits your available memory and CPU
+allocation. Each worker processes one slide at a time.</p>
+</blockquote>
+<p><strong>Step 5 — Adjust parameters as needed:</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: center;">Default</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>pixel_size_raw</code></td>
+<td style="text-align: center;"><code>0.5</code></td>
+<td style="text-align: left;">Microns per pixel in your original image</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>pixel_size</code></td>
+<td style="text-align: center;"><code>0.5</code></td>
+<td style="text-align: left;">Target pixel size after rescaling</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>patch_size</code></td>
+<td style="text-align: center;"><code>16</code></td>
+<td style="text-align: left;">Size of each patch used in analysis</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>density_thresh</code></td>
+<td style="text-align: center;"><code>100</code></td>
+<td style="text-align: left;">Density threshold for filtering</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>min_size</code></td>
+<td style="text-align: center;"><code>10</code></td>
+<td style="text-align: left;">Minimum size to remove isolated debris</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>num_workers</code></td>
+<td style="text-align: center;"><code>4</code></td>
+<td style="text-align: left;">Number of parallel processes to run</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>need_scaling_flag</code></td>
+<td style="text-align: center;"><code>True</code></td>
+<td style="text-align: left;">Recommended to keep <code>True</code> for multi mode</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>need_preprocessing_flag</code></td>
+<td style="text-align: center;"><code>True</code></td>
+<td style="text-align: left;">Recommended to keep <code>True</code> for multi mode</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>clean_background_flag</code></td>
+<td style="text-align: center;"><code>True</code></td>
+<td style="text-align: left;">Set to <code>False</code> to skip background cleaning</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>⚠️ <strong>Important:</strong> For multi mode, keep <code>need_scaling_flag</code> and
+<code>need_preprocessing_flag</code> set to <code>True</code>. Setting either to <code>False</code>
+will run on raw images and may produce inconsistent results.</p>
+<p>⚠️ Keep <code>--patch_size 16</code> for multi-image workflows. The multi-image
+runner passes the requested patch size to QC, while its preprocessing
+subprocess always uses the default of 16. Use the single-image runner
+if you need preprocessing to honor a different patch size.</p>
+</blockquote>
+<p><strong>Step 6 — Run the script:</strong></p>
+<pre><code class="language-sh">python run_HistoSweep_multi.py
+</code></pre>
+<hr />
+<h3 id="method-b-pass-arguments-via-command-line_1">Method B: Pass Arguments via Command Line</h3>
+<pre><code class="language-sh">python run_HistoSweep_multi.py \
+    --HE_prefix 'path/to/your/image/folder/' \
+    --output_dir 'path/to/your/output/' \
+    --num_workers 4 \
+    --pixel_size_raw 0.5 \
+    --pixel_size 0.5 \
+    --patch_size 16 \
+    --density_thresh 100 \
+    --min_size 10 \
+    --need_scaling_flag True \
+    --need_preprocessing_flag True \
+    --clean_background_flag True
+</code></pre>
+<hr />
+<h3 id="expected-output_1">Expected Output</h3>
+<p>When the script runs successfully you will see:</p>
+<pre><code>******* Starting HistoSweep MULTI image pipeline... *******
+Input dir: path/to/your/image/folder/
+Found X compatible image(s).
+Output dir: path/to/your/output/
+Workers: 4
+✅ HistoSweep MULTI processing complete.
+</code></pre>
+<p>Each slide gets its own subdirectory inside <code>output_dir</code>, with its own
+masks and parameter file. For example, running the demo will produce:</p>
+<pre><code>results/demo_multi/
+├── HistoSweep_Output_image_A/
+├── HistoSweep_Output_image_B/
+├── HistoSweep_Output_image_C/
+└── HistoSweep_Output_image_D/
+</code></pre>
+<h2 id="-_1">---</h2>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<p><strong>Missing package error:</strong>
+Make sure all packages are installed correctly:</p>
+<pre><code class="language-sh">conda install libvips
+pip install pyvips
+conda install -c conda-forge imagecodecs
+conda install tifffile
+pip install -r requirements.txt
+</code></pre>
+<p><strong>No images found error:</strong></p>
+<pre><code>❌ No images found. Exiting.
+</code></pre>
+<p>Make sure <code>HE_prefix</code> points to a folder containing supported image
+formats (<code>.tif</code>, <code>.svs</code>, <code>.ndpi</code>, etc.) and that filenames do not
+start with <code>._</code>.</p>
+<p><strong>Wrong image path:</strong>
+Make sure <code>HE_prefix</code> points to the correct folder containing your
+H&amp;E image files and includes a trailing slash.</p>
+<p><strong>Permission error on output folder:</strong>
+Make sure you have write permissions to the <code>output_dir</code> location.</p>
+<p><strong>Multi mode warning:</strong></p>
+<pre><code>⚠️ For multi mode, need_scaling_flag and need_preprocessing_flag should be True.
+</code></pre>
+<p>Set both flags back to <code>True</code> in the USER CONFIGURATION section or pass
+them as command line arguments.</p></article>
+      <nav class="page-turn" aria-label="Next page"><a href="option3-batch-job.html">Next &middot; Batch Job Submission</a></nav>
+      <footer><span>HistoSweep documentation</span><a href="assets/HistoSweep-LICENSE.txt">Project license</a></footer>
+    </main>
+  </div>
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="dialog-head"><h2 id="search-title">Search documentation</h2><button type="button" class="close-search" aria-label="Close search"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <label class="search-field"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.6" cy="10.6" r="6.8"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="Search pages, parameters, or output files" aria-label="Search pages, parameters, or output files" autocomplete="off"></label>
+    <p class="search-count" aria-live="polite"></p><ul class="search-results"></ul>
+  </dialog>
+</body>
+</html>

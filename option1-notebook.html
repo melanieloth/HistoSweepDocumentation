@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf9fc">
+  <title>Interactive Notebook · HistoSweep documentation</title>
+  <link rel="icon" href="assets/histosweep-mark.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/search-index.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#doc-body">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <button class="menu-toggle js-only" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <a class="wordmark" href="index.html"><img src="assets/histosweep-mark.png" alt="" width="48" height="37"><span>HistoSweep</span></a>
+      <span class="header-type">Documentation</span>
+      <div class="header-actions">
+        <button class="search-open js-only" aria-label="Search documentation" type="button" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.6" cy="10.6" r="6.8"/><path d="m16 16 5 5"/></svg><span>Search docs</span><kbd>/</kbd></button>
+        <a class="repo-link" aria-label="HistoSweep on GitHub" href="https://github.com/amesch441-o1/HistoSweep"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="5" r="2.1"/><circle cx="7" cy="19" r="2.1"/><circle cx="17" cy="7" r="2.1"/><path d="M7 8v9m0-3c7 0 10-1 10-5"/></svg><span>GitHub</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" id="site-nav">
+      <nav aria-label="Documentation">
+        <p class="nav-group">Getting started</p>
+        <a data-doc="index" href="index.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7M5 9v11h14V9M10 20v-6h4v6"/></svg><span>Overview</span></a>
+        <a data-doc="installation" href="installation.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m6.5 9 3 3-3 3M12.5 15h4"/></svg><span>Installation</span></a>
+        <a data-doc="inputs" href="inputs.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M4 9h16M4 14h8"/></svg><span>Input Modes &amp; Parameters</span></a>
+        <p class="nav-group">Tutorials</p>
+        <a data-doc="option1-notebook" href="option1-notebook.html" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5c3-1.5 6-1.5 9 .5 3-2 6-2 9-.5v13c-3-1.4-6-1.4-9 .5-3-1.9-6-1.9-9-.5z"/><path d="M12 6v13"/></svg><span>Interactive Notebook</span></a>
+        <a data-doc="option2-command-line" href="option2-command-line.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5c3-1.5 6-1.5 9 .5 3-2 6-2 9-.5v13c-3-1.4-6-1.4-9 .5-3-1.9-6-1.9-9-.5z"/><path d="M12 6v13"/></svg><span>Command Line Script</span></a>
+        <a data-doc="option3-batch-job" href="option3-batch-job.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5c3-1.5 6-1.5 9 .5 3-2 6-2 9-.5v13c-3-1.4-6-1.4-9 .5-3-1.9-6-1.9-9-.5z"/><path d="M12 6v13"/></svg><span>Batch Job Submission</span></a>
+        <p class="nav-group">Reference</p>
+        <a data-doc="reference" href="reference.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h5m4 0h7M4 12h9m4 0h3M4 18h2m4 0h10"/><circle cx="11" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg><span>Pipeline reference</span></a>
+        <p class="nav-group resources">Project resources</p>
+        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12889531/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h12v17H7a2.5 2.5 0 0 1 0-5h12M4.5 17.5v-12A2.5 2.5 0 0 1 7 3z"/><path d="M8 7h7m-7 3h5"/></svg><span>Methods paper</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m0-6-9 9m-1-8H5v15h14v-6"/></svg></a>
+        <a href="https://zenodo.org/records/18165537"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="4" rx="1"/><path d="M5 7v13h14V7M10 11h4"/></svg><span>Study data</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m0-6-9 9m-1-8H5v15h14v-6"/></svg></a>
+      </nav>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><a href="#overview">Overview</a><a href="#prerequisites">Prerequisites</a><a href="#how-to-launch">How to Launch</a><a href="#notebook-preview">Notebook Preview</a><a href="#expected-output">Expected Output</a></nav>
+      <div class="revision"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="5" r="2.1"/><circle cx="7" cy="19" r="2.1"/><circle cx="17" cy="7" r="2.1"/><path d="M7 8v9m0-3c7 0 10-1 10-5"/></svg><span>Source revision <a href="https://github.com/amesch441-o1/HistoSweep/tree/907e70021754295716bbc2671b37a17309f78e97">907e700</a></span></div>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><a href="index.html">Docs</a><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg><span>Interactive Notebook</span></div>
+      <article id="doc-body" tabindex="-1"><h1 id="option-1-interactive-jupyter-notebook">Option 1: Interactive Jupyter Notebook</h1>
+<p><em>(Recommended for First-Time Users)</em></p>
+<h2 id="overview">Overview</h2>
+<p>The Jupyter Notebook provides a step-by-step interactive walkthrough of the
+full HistoSweep pipeline — ideal if you are running it for the first time.
+It guides you through each stage of the quality filtering process with
+inline explanations and visual outputs.</p>
+<hr />
+<h2 id="prerequisites">Prerequisites</h2>
+<p>Complete the <a href="installation.html">Installation</a> guide before continuing.
+This covers cloning the repository, setting up the Conda environment,
+and verifying your setup with the module and image checks.</p>
+<p>Before running on your own images, configure your image folder and parameters as described
+in <a href="inputs.html">Input Modes &amp; Parameters</a>.</p>
+<hr />
+<h2 id="how-to-launch">How to Launch</h2>
+<p><strong>Step 1 — Activate the environment and move into the inner directory:</strong></p>
+<pre><code class="language-sh">conda activate histosweep
+cd HistoSweep
+</code></pre>
+<p><strong>Step 2 — Check Directory:</strong></p>
+<p>Ensure that you are in the <strong>inner <code>HistoSweep/</code> directory</strong></p>
+<p>Expected output:</p>
+<pre><code class="language-lua">/your/local/path/HistoSweep/HistoSweep
+</code></pre>
+<p><strong>Step 3 — Register the kernel and launch JupyterLab:</strong></p>
+<pre><code class="language-sh">python -m ipykernel install --sys-prefix --name histosweep --display-name &quot;Python (HistoSweep)&quot;
+jupyter lab run_HistoSweep.ipynb
+</code></pre>
+<p><strong>Step 4 — Select the correct kernel:</strong></p>
+<p>When the notebook opens, select <strong>Python (HistoSweep)</strong> from the kernel picker in the top-right corner of JupyterLab.</p>
+<p><strong>Step 5 —</strong>  Run all cells from top to bottom.</p>
+<hr />
+<h2 id="notebook-preview">Notebook Preview</h2>
+<p><a href="https://github.com/amesch441-o1/HistoSweep/blob/main/HistoSweep/run_HistoSweep.ipynb">View on GitHub</a></p>
+<h2 id="expected-output">Expected Output</h2>
+<p>Results will be saved to the folder specified in <code>output_dir</code>. To verify
+your results, check:</p>
+<ul>
+<li><code>mask-small.png</code> — patch grid overview</li>
+<li><code>mask.png</code> — full resolution tissue mask</li>
+<li><code>HistoSweep_parameters.txt</code> — record of all settings used</li>
+</ul>
+<blockquote>
+<p>💡 White marks retained tissue. Black marks excluded patches. Check the
+boundary of a tissue section, a nuclei-rich region, and any pale tissue
+you intend to analyze.</p>
+<p>💡 To inspect the effect of debris removal, rerun with
+<code>--clean_background_flag False</code> and a fresh output directory. A fresh
+directory also prevents a cached <code>he.*</code> or <code>he-scaled.*</code> from taking
+precedence over a new input.</p>
+</blockquote></article>
+      <nav class="page-turn" aria-label="Next page"><a href="option2-command-line.html">Next &middot; Command Line Script</a></nav>
+      <footer><span>HistoSweep documentation</span><a href="assets/HistoSweep-LICENSE.txt">Project license</a></footer>
+    </main>
+  </div>
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="dialog-head"><h2 id="search-title">Search documentation</h2><button type="button" class="close-search" aria-label="Close search"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <label class="search-field"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.6" cy="10.6" r="6.8"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="Search pages, parameters, or output files" aria-label="Search pages, parameters, or output files" autocomplete="off"></label>
+    <p class="search-count" aria-live="polite"></p><ul class="search-results"></ul>
+  </dialog>
+</body>
+</html>
