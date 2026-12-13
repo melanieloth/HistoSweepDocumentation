@@ -1,0 +1,22 @@
+name: Request tutorial publication
+
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  request-publication:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Request a build on the analysis repository
+        env:
+          GH_TOKEN: ${{ secrets.HISTOSWEEP_DISPATCH_TOKEN }}
+          ANALYSIS_REPOSITORY: ${{ vars.HISTOSWEEP_REPOSITORY || format('{0}/HistoSweep', github.repository_owner) }}
+        run: |
+          if [[ -z "$GH_TOKEN" ]]; then
+            echo "Publication was skipped because HISTOSWEEP_DISPATCH_TOKEN is unset."
+            exit 0
+          fi
+          gh workflow run pages.yml --ref main --repo "$ANALYSIS_REPOSITORY"

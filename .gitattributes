@@ -1,0 +1,9 @@
+* text=auto
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.py text eol=lf
+*.ipynb -text
+docs/assets/HistoSweep-LICENSE.txt -text -whitespace
+*.jpg binary
+*.png binary
